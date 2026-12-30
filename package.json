@@ -1,0 +1,24 @@
+{
+  "name": "cypress-ecommerce-automation",
+  "version": "1.0.0",
+  "description": "End-to-end QA Automation framework using Cypress 16, API Testing, UI Testing, Cucumber BDD, Mochawesome and GitHub Actions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karenvatest/cypress-ecommerce-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/karenvatest/cypress-ecommerce-automation/issues"
+  },
+  "homepage": "https://github.com/karenvatest/cypress-ecommerce-automation#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
